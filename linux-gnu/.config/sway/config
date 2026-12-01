@@ -7,6 +7,9 @@
 #
 # All modifications made to this file are also covered under the GPLv3 license.
 
+# Passes Sway's Wayland session variables to D-Bus and systemd --user
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP=sway
+
 # Mod key
 set $mod Mod4
 
@@ -27,9 +30,9 @@ exec --no-startup-id fcitx5 -d
 exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 
 # Change volume or toggle mute
-bindsym XF86AudioRaiseVolume exec --no-startup-id pulseaudio-ctl up 2
-bindsym XF86AudioLowerVolume exec --no-startup-id pulseaudio-ctl down 2
-bindsym XF86AudioMute exec --no-startup-id pulseaudio-ctl mute
+bindsym XF86AudioRaiseVolume exec --no-startup-id wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 2%+
+bindsym XF86AudioLowerVolume exec --no-startup-id wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%-
+bindsym XF86AudioMute exec --no-startup-id wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
 
 # Media player controls
 bindsym XF86AudioPlay exec playerctl play-pause

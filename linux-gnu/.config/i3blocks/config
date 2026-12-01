@@ -59,8 +59,8 @@ label=
 interval=15
 
 # Volume
-[volume-pulseaudio]
-command=$SCRIPT_DIR/volume-pulseaudio/volume-pulseaudio
+[volume-pipewire]
+command=$SCRIPT_DIR/volume-pipewire/volume-pipewire
 interval=once
 signal=1
 
