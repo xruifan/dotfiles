@@ -16,6 +16,15 @@
 
 window {
     background-color: rgba(10, 10, 14, 0.75);
+    animation-name: wlogout-window-in;
+    animation-duration: 0.3s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
+}
+
+@keyframes wlogout-window-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 button {
@@ -51,20 +60,20 @@ button:focus, button:active {
 /* Entrance: buttons (and their icons) fade in with a stagger */
 button {
     transition-property: background-color, background-size, border-color;
-    transition-duration: 0.25s;
+    transition-duration: 0.18s;
     transition-timing-function: ease-in-out;
     animation-name: wlogout-fade-in;
-    animation-duration: 0.45s;
+    animation-duration: 0.4s;
     animation-timing-function: ease-out;
     animation-fill-mode: both;
 }
 
 #lock { animation-delay: 0s; }
-#logout { animation-delay: 0.06s; }
-#suspend { animation-delay: 0.12s; }
-#hibernate { animation-delay: 0.18s; }
-#reboot { animation-delay: 0.24s; }
-#shutdown { animation-delay: 0.30s; }
+#logout { animation-delay: 0.05s; }
+#suspend { animation-delay: 0.10s; }
+#hibernate { animation-delay: 0.15s; }
+#reboot { animation-delay: 0.20s; }
+#shutdown { animation-delay: 0.25s; }
 
 @keyframes wlogout-fade-in {
     from { opacity: 0; }
