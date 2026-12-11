@@ -71,13 +71,24 @@
     padding: 0;
 }
 
-calendar:selected {
-    background: #7aa2f7;
+/* GTK4 GtkCalendar: day labels are label.day-number nodes;
+   today gets .today, the selected day gets :selected, marked days get :checked */
+.widget-calendar .calendar-container calendar .day-number.other-month {
+    opacity: 0.45;
+}
+
+.widget-calendar .calendar-container calendar .day-number.today {
+    color: #c9545d;
+    font-weight: bold;
+}
+
+.widget-calendar .calendar-container calendar .day-number:selected {
+    background-color: #7aa2f7;
     color: #111111;
     border-radius: 6px;
 }
 
-calendar.highlight {
-    color: #c9545d;
-    font-weight: bold;
+.widget-calendar .calendar-container calendar .day-number.today:selected {
+    background-color: #c9545d;
+    color: #ffffff;
 }
