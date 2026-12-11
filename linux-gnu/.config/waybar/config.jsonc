@@ -53,7 +53,9 @@
 		"format": "{:%H:%M:%S}",
 		"interval": 1,
 		"tooltip-format": "<tt><big>{calendar}</big></tt>",
-		"format-alt": "{:%Y/%m/%d}"
+		"format-alt": "{:%Y/%m/%d}",
+		"format-alt-click": "click-right",
+		"on-click": "swaync-client -t -sw"
 	},
 	"network": {
 		"format-wifi": "  {essid}",
