@@ -77,7 +77,8 @@ button:hover {
     font-size: 16px;
 }
 
-/* Hover: grow icon+text (16px -> 20px), transition only (keyframes font-size relayouts too much) */
+/* Hover feedback without relayout: fade color/background only.
+   Animating font-size re-lays out the whole bar every frame and lags. */
 #network,
 #cpu,
 #memory,
@@ -86,9 +87,9 @@ button:hover {
 #backlight,
 #pulseaudio,
 #custom-power {
-    transition-property: font-size;
-    transition-duration: 0.3s;
-    transition-timing-function: ease-out;
+    transition-property: color, background-color;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
 }
 
 #network:hover,
@@ -99,7 +100,15 @@ button:hover {
 #backlight:hover,
 #pulseaudio:hover,
 #custom-power:hover {
-    font-size: 20px;
+    color: #7aa2f7;
+    background-color: rgba(122, 162, 247, 0.15);
+}
+
+/* Custom modules: waybar sets prelight on the parent box, not the label,
+   so #custom-power:hover never matches. Target the label via its parent. */
+box:hover > label#custom-power {
+    color: Crimson;
+    background-color: rgba(220, 20, 60, 0.18);
 }
 
 /* Tray icons are images: scale the icon itself on hover */
@@ -173,6 +182,5 @@ label:focus {
 
 #custom-power:hover {
     color: Crimson;
-    font-size: 20px;
 }
 
