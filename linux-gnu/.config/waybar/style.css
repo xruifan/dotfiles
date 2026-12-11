@@ -77,51 +77,6 @@ button:hover {
     font-size: 16px;
 }
 
-/* Hover feedback without relayout: fade color/background only.
-   Animating font-size re-lays out the whole bar every frame and lags. */
-#network,
-#cpu,
-#memory,
-#temperature,
-#battery,
-#backlight,
-#pulseaudio,
-#custom-power {
-    transition-property: color, background-color;
-    transition-duration: 0.25s;
-    transition-timing-function: ease-in-out;
-}
-
-#network:hover,
-#cpu:hover,
-#memory:hover,
-#temperature:hover,
-#battery:hover,
-#backlight:hover,
-#pulseaudio:hover,
-#custom-power:hover {
-    color: #7aa2f7;
-    background-color: rgba(122, 162, 247, 0.15);
-}
-
-/* Custom modules: waybar sets prelight on the parent box, not the label,
-   so #custom-power:hover never matches. Target the label via its parent. */
-box:hover > label#custom-power {
-    color: Crimson;
-    background-color: rgba(220, 20, 60, 0.18);
-}
-
-/* Tray icons are images: scale the icon itself on hover */
-#tray > widget {
-    transition-property: -gtk-icon-transform;
-    transition-duration: 0.35s;
-    transition-timing-function: ease-out;
-}
-
-#tray > widget:hover {
-    -gtk-icon-transform: scale(1.5);
-}
-
 @keyframes blink {
     0% {
         color: Crimson;
