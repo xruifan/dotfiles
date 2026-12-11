@@ -17,9 +17,6 @@
 		"sway/workspaces",
 		"sway/window"
 	],
-	"modules-center": [
-		"clock"
-	],
 	"modules-right": [
 		"network",
 		"cpu",
@@ -28,6 +25,7 @@
 		"battery",
 		"backlight",
 		"pulseaudio",
+		"clock",
 		"tray",
 		"custom/power"
 	],
@@ -52,7 +50,7 @@
 	"clock": {
 		"format": "{:%H:%M:%S}",
 		"interval": 1,
-		"tooltip-format": "<tt><big>{calendar}</big></tt>",
+		"tooltip": false,
 		"format-alt": "{:%Y/%m/%d}",
 		"format-alt-click": "click-right",
 		"on-click": "swaync-client -t -sw"
