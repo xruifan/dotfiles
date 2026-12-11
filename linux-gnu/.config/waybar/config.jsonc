@@ -56,8 +56,8 @@
 		"on-click": "swaync-client -t -sw"
 	},
 	"network": {
-		"format-wifi": "  {essid}",
-		"format-ethernet": "  {ifname}",
+		"format-wifi": " {essid}",
+		"format-ethernet": " {ifname}",
 		"format-disconnected": " ",
 		"interval": 10,
 		"max-length": 50,
@@ -69,7 +69,7 @@
 			"warning": 50,
 			"critical": 80
 		},
-		"format": "  {usage}%",
+		"format": " {usage}%",
 		"interval": 10
 	},
 	"memory": {
@@ -89,16 +89,16 @@
 		"format": "{icon} {capacity}%",
 		"format-charging": " {capacity}%",
 		"format-icons": [
-			" ",
-			" ",
-			" ",
-			" ",
-			" "
+			"",
+			"",
+			"",
+			"",
+			""
 		],
 		"interval": 10
 	},
 	"temperature": {
-		"format": "  {temperatureC}°C",
+		"format": " {temperatureC}°C",
 		"interval": 10,
 		"critical-threshold": 80,
 		"tooltip-format": "{temperatureF}°F, {temperatureK}°K"
@@ -106,8 +106,8 @@
 	"backlight": {
 		"format": "{icon} {percent}%",
 		"format-icons": [
-			"󰃟 ",
-			"󰃠 "
+			"󰃟",
+			"󰃠"
 		]
 	},
 	"pulseaudio": {
