@@ -77,7 +77,7 @@ button:hover {
     font-size: 16px;
 }
 
-/* Hover: grow icon+text (16px -> 20px) with a transition and a keyframe pop */
+/* Hover: grow icon+text (16px -> 20px), transition only (keyframes font-size relayouts too much) */
 #network,
 #cpu,
 #memory,
@@ -87,7 +87,7 @@ button:hover {
 #pulseaudio,
 #custom-power {
     transition-property: font-size;
-    transition-duration: 0.35s;
+    transition-duration: 0.3s;
     transition-timing-function: ease-out;
 }
 
@@ -100,15 +100,6 @@ button:hover {
 #pulseaudio:hover,
 #custom-power:hover {
     font-size: 20px;
-    animation-name: bar-icon-grow;
-    animation-duration: 0.35s;
-    animation-timing-function: ease-out;
-    animation-fill-mode: both;
-}
-
-@keyframes bar-icon-grow {
-    from { font-size: 16px; }
-    to { font-size: 20px; }
 }
 
 /* Tray icons are images: scale the icon itself on hover */
@@ -182,5 +173,6 @@ label:focus {
 
 #custom-power:hover {
     color: Crimson;
+    font-size: 20px;
 }
 
