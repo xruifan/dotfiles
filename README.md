@@ -80,7 +80,7 @@ and nvim will start with missing pieces.
    `swayidle` locks the screen after 5 minutes and suspends after 15; it also
    locks before sleep. `slurp` is required for the region-screenshot binds.
    `swaync` is the notification daemon; `$mod+n` opens its control center,
-   which also contains the calendar. Middle-clicking the waybar cpu/memory
+   which also contains the calendar. Clicking the waybar cpu/memory
    modules opens `htop` in kitty.
 
 # How to use them?

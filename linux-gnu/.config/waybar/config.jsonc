@@ -71,6 +71,7 @@
 		},
 		"format": " {usage}%",
 		"interval": 10,
+		"on-click": "kitty -e htop",
 		"on-click-middle": "kitty -e htop"
 	},
 	"memory": {
@@ -80,6 +81,7 @@
 		},
 		"format": "󰗮 {percentage}%",
 		"interval": 10,
+		"on-click": "kitty -e htop",
 		"on-click-middle": "kitty -e htop",
 		"tooltip-format": "{used:0.1f}/{total:0.1f} GiB"
 	},
