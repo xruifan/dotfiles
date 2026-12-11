@@ -25,7 +25,7 @@ This repo contains my personal dot files. The files are written by myself or gat
 
 ## Fonts:
   - nerd-fonts
-  - otf-apple-fonts
+  - maple-mono (NF-CN)
 
 # Prerequisites
 The configs reference these programs, and none of them are vendored in this
@@ -62,9 +62,11 @@ and nvim will start with missing pieces.
    `nvim-treesitter` main branch. `lazy.nvim` bootstraps itself on first start;
    `mason` installs `stylua` and `tree-sitter-cli` automatically.
 
-7. **Fonts** — Nerd Fonts are required for the prompt and status bar glyphs;
-   `common/.config/kitty/kitty.conf` uses SF Mono (install `otf-apple-fonts`
-   on Linux, available via AUR) and `linux-gnu/.config/i3/config` uses Fira Code.
+7. **Fonts** — `Maple Mono NF CN` is used across kitty, i3, sway and waybar:
+   it has Nerd Font glyphs built in and CJK glyphs exactly twice the Latin
+   width, so Chinese and English stay aligned. Install it into
+   `~/.local/share/fonts/` (or use `maplemono-nf-cn` from the AUR); Nerd Fonts
+   are still needed for the prompt and status bar glyphs.
 
 8. **opencode** — config is optional; see [Not tracked](#not-tracked) for the
    files OpenCode manages itself.

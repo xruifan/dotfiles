@@ -14,7 +14,7 @@ exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY SWAYSOCK XDG_C
 set $mod Mod4
 
 # Font for window titles.
-font pango:SF Mono 11
+font pango:Maple Mono NF CN 11
 
 # waybar
 exec waybar
