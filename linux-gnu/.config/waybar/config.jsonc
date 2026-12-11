@@ -114,7 +114,7 @@
 		"format": "{icon} {volume}%",
 		"format-bluetooth": "{icon} {volume}% {format_source}",
 		"format-bluetooth-muted": "  {volume}% {format_source}",
-		"format-muted": "  {volume}%",
+		"format-muted": " {volume}%",
 		"format-source": " {volume}%",
 		"format-source-muted": " ",
 		"format-icons": {
@@ -125,9 +125,9 @@
 			"portable": "",
 			"car": "",
 			"default": [
-				"  ",
-				"  ",
-				"  "
+				"",
+				"",
+				""
 			]
 		},
 		"on-click": "pavucontrol",
