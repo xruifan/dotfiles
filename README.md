@@ -14,6 +14,7 @@ This repo contains my personal dot files. The files are written by myself or gat
   - sway
   - i3
   - waybar
+  - swaync
   - i3blocks
   - picom
   - wofi
@@ -73,11 +74,13 @@ and nvim will start with missing pieces.
 9. **Wayland desktop tools** — the sway, waybar and wlogout configs call these
    directly:
    ```sh
-   sudo pacman -S sway swaybg waybar wofi wlogout grim slurp wl-clipboard \
+   sudo pacman -S sway swaybg waybar swaync wofi wlogout grim slurp wl-clipboard \
      swaylock swayidle playerctl fcitx5
    ```
    `swayidle` locks the screen after 5 minutes and suspends after 15; it also
    locks before sleep. `slurp` is required for the region-screenshot binds.
+   `swaync` is the notification daemon; `$mod+n` opens its control center,
+   which also contains the calendar.
 
 # How to use them?
 ```sh

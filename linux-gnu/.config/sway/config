@@ -19,6 +19,9 @@ font pango:Maple Mono NF CN 11
 # waybar
 exec waybar
 
+# notification daemon + control center (also holds the calendar)
+exec swaync
+
 # Idle handling: lock after 5 min, suspend after 15 min, always lock before sleep
 exec swayidle -w timeout 300 'swaylock -f -c 000000' timeout 900 'systemctl suspend' before-sleep 'swaylock -f -c 000000'
 
@@ -148,6 +151,9 @@ bindsym $mod+Shift+minus move scratchpad
 
 # Lock the screen
 bindsym $mod+Escape exec --no-startup-id swaylock -f -c 000000
+
+# Notification center (with calendar)
+bindsym $mod+n exec --no-startup-id swaync-client -t -sw
 
 # Seload the configuration file
 bindsym $mod+Shift+c exec swaymsg reload
