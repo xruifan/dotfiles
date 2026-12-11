@@ -26,6 +26,10 @@ This repo contains my personal dot files. The files are written by myself or gat
 ## Fonts:
   - nerd-fonts
   - maple-mono (NF-CN)
+  - adobe-source-han-sans-tw / -cn (the fontconfig alias in
+    `common/.config/fontconfig/fonts.conf` prefers these for CJK in
+    sans-serif fallback, otherwise Chromium apps like Vesktop pick the
+    monospace Maple Mono and CJK text looks widely spaced)
 
 # Prerequisites
 The configs reference these programs, and none of them are vendored in this
