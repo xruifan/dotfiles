@@ -15,7 +15,7 @@
 }
 
 window {
-    background-image: linear-gradient(to bottom, rgba(20, 20, 26, 0.75), rgba(9, 9, 12, 0.82));
+    background-color: rgba(10, 10, 14, 0.58);
 }
 
 button {
@@ -26,7 +26,7 @@ button {
     font-family: "Maple Mono NF CN";
     font-size: 20px;
     color: #e6e6e6;
-    background-color: rgba(255, 255, 255, 0.045);
+    background-color: rgba(255, 255, 255, 0.08);
     border-style: solid;
     border-width: 1px;
     background-repeat: no-repeat;
@@ -36,14 +36,14 @@ button {
 
 /* Mouse hover: mild highlight */
 button:hover {
-    background-color: rgba(255, 255, 255, 0.10);
+    background-color: rgba(255, 255, 255, 0.14);
     border-color: rgba(255, 255, 255, 0.18);
     background-size: 38%;
 }
 
 /* Keyboard focus / active: stronger highlight so it stays distinct from hover */
 button:focus, button:active {
-    background-color: rgba(255, 255, 255, 0.15);
+    background-color: rgba(255, 255, 255, 0.20);
     border-color: rgba(255, 255, 255, 0.28);
     background-size: 42%;
 }
