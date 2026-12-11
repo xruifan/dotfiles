@@ -77,7 +77,7 @@ button:hover {
     font-size: 16px;
 }
 
-/* Hover: grow icon+text a little (16px -> 18px) */
+/* Hover: grow icon+text (16px -> 20px) with a transition and a keyframe pop */
 #network,
 #cpu,
 #memory,
@@ -87,8 +87,8 @@ button:hover {
 #pulseaudio,
 #custom-power {
     transition-property: font-size;
-    transition-duration: 0.2s;
-    transition-timing-function: ease-in-out;
+    transition-duration: 0.35s;
+    transition-timing-function: ease-out;
 }
 
 #network:hover,
@@ -99,18 +99,27 @@ button:hover {
 #backlight:hover,
 #pulseaudio:hover,
 #custom-power:hover {
-    font-size: 18px;
+    font-size: 20px;
+    animation-name: bar-icon-grow;
+    animation-duration: 0.35s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
+}
+
+@keyframes bar-icon-grow {
+    from { font-size: 16px; }
+    to { font-size: 20px; }
 }
 
 /* Tray icons are images: scale the icon itself on hover */
 #tray > widget {
     transition-property: -gtk-icon-transform;
-    transition-duration: 0.2s;
-    transition-timing-function: ease-in-out;
+    transition-duration: 0.35s;
+    transition-timing-function: ease-out;
 }
 
 #tray > widget:hover {
-    -gtk-icon-transform: scale(1.25);
+    -gtk-icon-transform: scale(1.5);
 }
 
 @keyframes blink {
