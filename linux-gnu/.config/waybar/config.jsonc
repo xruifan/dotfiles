@@ -70,7 +70,8 @@
 			"critical": 80
 		},
 		"format": " {usage}%",
-		"interval": 10
+		"interval": 10,
+		"on-click-middle": "kitty -e htop"
 	},
 	"memory": {
 		"states": {
@@ -79,6 +80,7 @@
 		},
 		"format": "󰗮 {percentage}%",
 		"interval": 10,
+		"on-click-middle": "kitty -e htop",
 		"tooltip-format": "{used:0.1f}/{total:0.1f} GiB"
 	},
 	"battery": {

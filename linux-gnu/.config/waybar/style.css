@@ -72,6 +72,12 @@ button:hover {
     padding: 0 4px;
 }
 
+/* Reserve enough width so digit count changes (0% -> 100%) don't shift neighbours */
+#cpu,
+#memory {
+    min-width: 60px;
+}
+
 #clock {
     padding: 0 10px 0 24px;
     font-size: 16px;

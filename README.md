@@ -75,12 +75,13 @@ and nvim will start with missing pieces.
    directly:
    ```sh
    sudo pacman -S sway swaybg waybar swaync wofi wlogout grim slurp wl-clipboard \
-     swaylock swayidle playerctl fcitx5
+     swaylock swayidle playerctl fcitx5 htop
    ```
    `swayidle` locks the screen after 5 minutes and suspends after 15; it also
    locks before sleep. `slurp` is required for the region-screenshot binds.
    `swaync` is the notification daemon; `$mod+n` opens its control center,
-   which also contains the calendar.
+   which also contains the calendar. Middle-clicking the waybar cpu/memory
+   modules opens `htop` in kitty.
 
 # How to use them?
 ```sh
