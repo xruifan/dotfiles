@@ -78,9 +78,11 @@ and nvim will start with missing pieces.
 9. **Wayland desktop tools** — the sway, waybar and wlogout configs call these
    directly:
    ```sh
-   sudo pacman -S sway swaybg waybar swaync wofi wlogout grim slurp wl-clipboard \
+   sudo pacman -S sway swaybg waybar swaync wofi grim slurp wl-clipboard \
      swaylock swayidle playerctl fcitx5 htop
    ```
+   `wlogout` is AUR-only now (not in the official repos, `pacman -S wlogout`
+   fails with "target not found"): install it with `yay -S wlogout`.
    `swayidle` locks the screen after 5 minutes and suspends after 15; it also
    locks before sleep. `slurp` is required for the region-screenshot binds.
    `swaync` is the notification daemon; `$mod+n` opens its control center,
