@@ -77,6 +77,42 @@ button:hover {
     font-size: 16px;
 }
 
+/* Hover: grow icon+text a little (16px -> 18px) */
+#network,
+#cpu,
+#memory,
+#temperature,
+#battery,
+#backlight,
+#pulseaudio,
+#custom-power {
+    transition-property: font-size;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+}
+
+#network:hover,
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#battery:hover,
+#backlight:hover,
+#pulseaudio:hover,
+#custom-power:hover {
+    font-size: 18px;
+}
+
+/* Tray icons are images: scale the icon itself on hover */
+#tray > widget {
+    transition-property: -gtk-icon-transform;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+}
+
+#tray > widget:hover {
+    -gtk-icon-transform: scale(1.25);
+}
+
 @keyframes blink {
     0% {
         color: Crimson;
