@@ -71,8 +71,8 @@
 		},
 		"format": " {usage}%",
 		"interval": 10,
-		"on-click": "kitty -e htop",
-		"on-click-middle": "kitty -e htop"
+		"on-click": "kitty -e htop -s PERCENT_CPU",
+		"on-click-middle": "kitty -e htop -s PERCENT_CPU"
 	},
 	"memory": {
 		"states": {
@@ -81,8 +81,8 @@
 		},
 		"format": "󰗮 {percentage}%",
 		"interval": 10,
-		"on-click": "kitty -e htop",
-		"on-click-middle": "kitty -e htop",
+		"on-click": "kitty -e htop -s PERCENT_MEM",
+		"on-click-middle": "kitty -e htop -s PERCENT_MEM",
 		"tooltip-format": "{used:0.1f}/{total:0.1f} GiB"
 	},
 	"battery": {
