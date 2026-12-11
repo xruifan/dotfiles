@@ -15,32 +15,36 @@
 }
 
 window {
-    background-color: rgba(12, 12, 12, 0.8);
+    background-image: linear-gradient(to bottom, rgba(20, 20, 26, 0.88), rgba(9, 9, 12, 0.92));
 }
 
 button {
-    border-radius: 0;
-    border-color: #333333;
+    margin: 14px;
+    border-radius: 24px;
+    border-color: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
     font-family: "Maple Mono NF CN";
     font-size: 20px;
     color: #e6e6e6;
-    background-color: #1E1E1E;
+    background-color: rgba(255, 255, 255, 0.045);
     border-style: solid;
     border-width: 1px;
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: 50% 42%;
     background-size: 35%;
 }
 
 /* Mouse hover: mild highlight */
 button:hover {
-    background-color: #2E2E2E;
+    background-color: rgba(255, 255, 255, 0.10);
+    border-color: rgba(255, 255, 255, 0.18);
     background-size: 38%;
 }
 
 /* Keyboard focus / active: stronger highlight so it stays distinct from hover */
 button:focus, button:active {
-    background-color: #3D3D3D;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.28);
     background-size: 42%;
 }
 
