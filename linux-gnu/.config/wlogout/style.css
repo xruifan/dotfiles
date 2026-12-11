@@ -34,7 +34,7 @@ button {
 
 button:focus, button:active, button:hover {
     background-color: #2E2E2E;
-    background-size: 38%;
+    background-size: 42%;
 }
 
 /* Entrance: buttons (and their icons) fade in with a stagger */
