@@ -34,6 +34,30 @@ button {
 
 button:focus, button:active, button:hover {
     background-color: #2E2E2E;
+    background-size: 38%;
+}
+
+/* Entrance: buttons (and their icons) fade in with a stagger */
+button {
+    transition-property: background-color, background-size, border-color;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
+    animation-name: wlogout-fade-in;
+    animation-duration: 0.45s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
+}
+
+#lock { animation-delay: 0s; }
+#logout { animation-delay: 0.06s; }
+#suspend { animation-delay: 0.12s; }
+#hibernate { animation-delay: 0.18s; }
+#reboot { animation-delay: 0.24s; }
+#shutdown { animation-delay: 0.30s; }
+
+@keyframes wlogout-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 
