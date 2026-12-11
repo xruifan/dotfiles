@@ -15,7 +15,7 @@
 }
 
 window {
-    background-color: rgba(10, 10, 14, 0.75);
+    background-color: rgba(10, 10, 14, 0.82);
     animation-name: wlogout-window-in;
     animation-duration: 0.3s;
     animation-timing-function: ease-out;
