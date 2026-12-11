@@ -32,8 +32,15 @@ button {
     background-size: 35%;
 }
 
-button:focus, button:active, button:hover {
+/* Mouse hover: mild highlight */
+button:hover {
     background-color: #2E2E2E;
+    background-size: 38%;
+}
+
+/* Keyboard focus / active: stronger highlight so it stays distinct from hover */
+button:focus, button:active {
+    background-color: #3D3D3D;
     background-size: 42%;
 }
 
