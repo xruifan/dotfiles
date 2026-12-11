@@ -1,5 +1,5 @@
 :root {
-    --cc-bg: rgba(24, 24, 24, 0.94);
+    --cc-bg: rgb(24, 24, 24);
     --noti-bg: 32, 32, 32;
     --noti-bg-alpha: 0.9;
     --noti-bg-darker: rgb(26, 26, 26);
