@@ -20,10 +20,10 @@ window {
 
 button {
     border-radius: 0;
-    border-color: black;
-    text-decoration-color: gray;
+    border-color: #333333;
+    font-family: "Maple Mono NF CN";
     font-size: 20px;
-    color: white;
+    color: #e6e6e6;
     background-color: #1E1E1E;
     border-style: solid;
     border-width: 1px;

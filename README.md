@@ -16,7 +16,6 @@ This repo contains my personal dot files. The files are written by myself or gat
   - waybar
   - i3blocks
   - picom
-  - rofi
   - wofi
   - wlogout
 
@@ -70,6 +69,15 @@ and nvim will start with missing pieces.
 
 8. **opencode** — config is optional; see [Not tracked](#not-tracked) for the
    files OpenCode manages itself.
+
+9. **Wayland desktop tools** — the sway, waybar and wlogout configs call these
+   directly:
+   ```sh
+   sudo pacman -S sway swaybg waybar wofi wlogout grim slurp wl-clipboard \
+     swaylock swayidle playerctl fcitx5
+   ```
+   `swayidle` locks the screen after 5 minutes and suspends after 15; it also
+   locks before sleep. `slurp` is required for the region-screenshot binds.
 
 # How to use them?
 ```sh

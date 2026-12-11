@@ -8,7 +8,7 @@
 # All modifications made to this file are also covered under the GPLv3 license.
 
 # Passes Sway's Wayland session variables to D-Bus and systemd --user
-exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP=sway
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY SWAYSOCK XDG_CURRENT_DESKTOP=sway XDG_SESSION_TYPE=wayland
 
 # Mod key
 set $mod Mod4
@@ -18,6 +18,9 @@ font pango:Maple Mono NF CN 11
 
 # waybar
 exec waybar
+
+# Idle handling: lock after 5 min, suspend after 15 min, always lock before sleep
+exec swayidle -w timeout 300 'swaylock -f -c 000000' timeout 900 'systemctl suspend' before-sleep 'swaylock -f -c 000000'
 
 # Wallpaper
 set $wallpaper "$HOME/Pictures/wallpaper.jpg"
@@ -142,6 +145,9 @@ bindsym $mod+Shift+9 move container to workspace number $ws9
 # Scratchpad
 bindsym $mod+minus scratchpad show
 bindsym $mod+Shift+minus move scratchpad
+
+# Lock the screen
+bindsym $mod+Escape exec --no-startup-id swaylock -f -c 000000
 
 # Seload the configuration file
 bindsym $mod+Shift+c exec swaymsg reload
