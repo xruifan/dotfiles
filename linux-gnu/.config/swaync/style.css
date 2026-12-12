@@ -91,9 +91,11 @@
     background: #2e2e2e;
 }
 
-/* Do not disturb */
-.widget-dnd > label {
-    font-size: 1rem;
+/* Do not disturb and Sunlight label share the same size */
+.widget-dnd > label,
+.widget-label > label {
+    font-size: 15px;
+    color: #e6e6e6;
 }
 
 /* Calendar */
