@@ -35,23 +35,23 @@
 /* Color temperature toggle styled as a switch: pill track with a round
    knob (radial gradient) that slides left/right on :checked */
 .widget-buttons-grid flowboxchild > button {
-    margin-left: 310px;
-    min-height: 26px;
+    margin-left: 316px;
+    min-height: 24px;
     padding: 0;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 13px;
-    background-color: rgba(255, 255, 255, 0.14);
-    background-image: radial-gradient(circle, #ffffff 58%, rgba(255, 255, 255, 0) 60%);
+    border: 1px solid rgba(0, 0, 0, 0.35);
+    border-radius: 12px;
+    background-color: #3d3d3d;
+    background-image: radial-gradient(circle, #ffffff 52%, rgba(255, 255, 255, 0) 54%);
     background-repeat: no-repeat;
-    background-size: 26px 26px;
-    background-position: left center;
+    background-size: 24px 24px;
+    background-position: 1px center;
     transition-property: background-color, background-position, border-color;
     transition-duration: 0.25s;
     transition-timing-function: ease-in-out;
 }
 
 .widget-buttons-grid flowboxchild > button:hover {
-    background-color: rgba(255, 255, 255, 0.20);
+    background-color: #484848;
 }
 
 .widget-buttons-grid flowboxchild > button:focus {
@@ -61,8 +61,8 @@
 
 .widget-buttons-grid flowboxchild > button.toggle:checked {
     background-color: #7aa2f7;
-    background-position: right center;
-    border-color: #7aa2f7;
+    background-position: 100% center;
+    border-color: rgba(0, 0, 0, 0.2);
 }
 
 .widget-buttons-grid flowboxchild > button.toggle:checked:hover {
