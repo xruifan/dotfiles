@@ -120,7 +120,7 @@
 				""
 			]
 		},
-		"on-click": "pavucontrol",
+		"on-click": "pwvucontrol",
 		"on-click-middle": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
 	},
 	"tray": {
