@@ -16,7 +16,14 @@ return { -- LSP Configuration & Plugins
       group = vim.api.nvim_create_augroup('kickstart-lsp-attach', { clear = true }),
       callback = function(event)
         local map = function(keys, func, desc)
-          vim.keymap.set('n', keys, func, { buffer = event.buf, desc = 'LSP: ' .. desc })
+          -- `buf` renamed from deprecated `buffer` in Nvim 0.12.
+          local opts = { desc = 'LSP: ' .. desc }
+          if vim.fn.has 'nvim-0.12' == 1 then
+            opts.buf = event.buf
+          else
+            opts.buffer = event.buf
+          end
+          vim.keymap.set('n', keys, func, opts)
         end
 
         map('gd', require('telescope.builtin').lsp_definitions, '[G]oto [D]efinition')
@@ -33,15 +40,21 @@ return { -- LSP Configuration & Plugins
         -- Clear references when cursor moves
         local client = vim.lsp.get_client_by_id(event.data.client_id)
         if client and client.server_capabilities.documentHighlightProvider then
-          vim.api.nvim_create_autocmd({ 'CursorHold', 'CursorHoldI' }, {
-            buffer = event.buf,
-            callback = vim.lsp.buf.document_highlight,
-          })
+          -- `buf` renamed from deprecated `buffer` in Nvim 0.13.
+          local buf_opt = vim.fn.has 'nvim-0.13' == 1 and { buf = event.buf } or { buffer = event.buf }
+          vim.api.nvim_create_autocmd(
+            { 'CursorHold', 'CursorHoldI' },
+            vim.tbl_extend('force', buf_opt, {
+              callback = vim.lsp.buf.document_highlight,
+            })
+          )
 
-          vim.api.nvim_create_autocmd({ 'CursorMoved', 'CursorMovedI' }, {
-            buffer = event.buf,
-            callback = vim.lsp.buf.clear_references,
-          })
+          vim.api.nvim_create_autocmd(
+            { 'CursorMoved', 'CursorMovedI' },
+            vim.tbl_extend('force', buf_opt, {
+              callback = vim.lsp.buf.clear_references,
+            })
+          )
         end
       end,
     })
@@ -78,15 +91,15 @@ return { -- LSP Configuration & Plugins
     })
     require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
-    require('mason-lspconfig').setup {
-      handlers = {
-        function(server_name)
-          local server = servers[server_name] or {}
-          server.capabilities = vim.tbl_deep_extend('force', {}, capabilities, server.capabilities or {})
-          vim.lsp.config(server_name, server)
-          vim.lsp.enable(server_name)
-        end,
-      },
-    }
+    -- mason-lspconfig v2 removed the `handlers` option (it was silently
+    -- ignored, so custom server settings/capabilities never applied).
+    -- Configure servers directly and let mason-lspconfig auto-enable
+    -- Mason-installed servers.
+    for server_name, server in pairs(servers) do
+      server.capabilities = vim.tbl_deep_extend('force', {}, capabilities, server.capabilities or {})
+      vim.lsp.config(server_name, server)
+      vim.lsp.enable(server_name)
+    end
+    require('mason-lspconfig').setup {}
   end,
 }
