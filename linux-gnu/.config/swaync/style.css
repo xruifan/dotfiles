@@ -98,6 +98,11 @@
     color: #e6e6e6;
 }
 
+.widget-volume > box > label {
+    font-size: 15px;
+    color: #e6e6e6;
+}
+
 /* Calendar */
 .widget-calendar {
     padding: 8px 4px 0 4px;

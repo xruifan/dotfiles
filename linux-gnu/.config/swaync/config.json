@@ -36,6 +36,7 @@
 		"label",
 		"buttons-grid",
 		"slider",
+		"volume",
 		"notifications"
 	],
 	"widget-config": {
@@ -80,6 +81,10 @@
 		},
 		"label": {
 			"text": "Night Light"
+		},
+		"volume": {
+			"label": "Volume",
+			"show-per-app": true
 		}
 	}
 }
