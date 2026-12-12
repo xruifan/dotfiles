@@ -33,6 +33,7 @@
 		"calendar",
 		"title",
 		"dnd",
+		"label",
 		"buttons-grid",
 		"slider",
 		"notifications"
@@ -56,7 +57,7 @@
 			"text": "Do not disturb"
 		},
 		"buttons-grid": {
-			"buttons-per-row": 3,
+			"buttons-per-row": 1,
 			"actions": [
 				{
 					"label": "Enable",
@@ -68,7 +69,7 @@
 			]
 		},
 		"slider": {
-			"label": "Temp",
+			"label": "",
 			"min": 1000,
 			"max": 6500,
 			"min_limit": 1000,
@@ -76,6 +77,9 @@
 			"value_scale": 0,
 			"cmd_setter": "$HOME/.config/swaync/gammastep-set.sh $value",
 			"cmd_getter": "sh -c 'cat ~/.local/state/gammastep-temp 2>/dev/null || echo 6500'"
+		},
+		"label": {
+			"text": "Color Temperature"
 		}
 	}
 }

@@ -31,9 +31,20 @@
 .widget-buttons-grid flowboxchild > button {
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid #333333;
-    border-radius: 20px;
+    border-radius: 13px;
     color: #e6e6e6;
-    padding: 6px 10px;
+    padding: 0;
+    min-height: 26px;
+    margin-left: 260px;
+}
+
+.widget-buttons-grid flowboxchild > button:focus {
+    border-color: #333333;
+    box-shadow: none;
+}
+
+.widget-buttons-grid flowboxchild > button.toggle:checked:focus {
+    border-color: #7aa2f7;
 }
 
 .widget-buttons-grid flowboxchild > button:hover {
