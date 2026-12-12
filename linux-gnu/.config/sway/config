@@ -40,7 +40,6 @@ exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
 exec udiskie --notify --smart-tray
 exec kanshi
-exec nm-applet --indicator
 
 # Change volume or toggle mute
 bindsym XF86AudioRaiseVolume exec --no-startup-id wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 2%+
