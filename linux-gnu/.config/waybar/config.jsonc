@@ -28,7 +28,10 @@
 	],
 	"group/network": {
 		"orientation": "inherit",
-		"modules": ["network", "custom/wifi-info"],
+		"modules": [
+			"network",
+			"custom/wifi-info"
+		],
 		"drawer": {
 			"transition-duration": 300,
 			"reveal-delay": 120
@@ -36,7 +39,10 @@
 	},
 	"group/bluetooth": {
 		"orientation": "inherit",
-		"modules": ["bluetooth", "custom/bt-info"],
+		"modules": [
+			"bluetooth",
+			"custom/bt-info"
+		],
 		"drawer": {
 			"transition-duration": 300,
 			"reveal-delay": 120
@@ -44,7 +50,10 @@
 	},
 	"group/clock": {
 		"orientation": "inherit",
-		"modules": ["clock", "custom/seconds"],
+		"modules": [
+			"clock",
+			"custom/seconds"
+		],
 		"drawer": {
 			"transition-duration": 300,
 			"reveal-delay": 120
