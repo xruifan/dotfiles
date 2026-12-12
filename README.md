@@ -4,8 +4,8 @@ Personal dotfiles managed with [GNU Stow](https://www.gnu.org/software/stow/), s
 
 ## Configs
 
-- **Common**: zsh, kitty, tmux, nvim, opencode
-- **linux-gnu**: hypr, sway, i3, waybar, swaync, i3blocks, picom, wofi, wlogout
+- **Common**: zsh, kitty, tmux, nvim, opencode, fontconfig
+- **linux-gnu**: sway, waybar, swaync, wofi, wlogout, gammastep, kanshi
 - **darwin**: aerospace
 
 ## Fonts
