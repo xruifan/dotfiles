@@ -43,7 +43,7 @@ tmux TPM:
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-Then `prefix + I` in tmux. Neovim 0.11+. opencode is optional.
+Then `prefix + I` in tmux. Neovim 0.11+.
 
 ## Usage
 
@@ -63,7 +63,3 @@ Re-run anytime; it aborts if a real file blocks a symlink.
 Never commit these:
 
 - `~/.zshenv.local`, `~/.zshrc.local`
-- `~/.config/opencode/cli.json`
-- `~/.config/opencode/service.json` (**contains a local service password**)
-
-Only `opencode.json` is tracked.
