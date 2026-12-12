@@ -14,18 +14,58 @@
 		"sway/window"
 	],
 	"modules-right": [
-		"network",
-		"bluetooth",
+		"group/network",
+		"group/bluetooth",
 		"cpu",
 		"memory",
 		"temperature",
 		"battery",
 		"custom/backlight",
 		"pulseaudio",
-		"clock",
+		"group/clock",
 		"tray",
 		"custom/power"
 	],
+	"group/network": {
+		"orientation": "inherit",
+		"modules": ["network", "custom/wifi-info"],
+		"drawer": {
+			"transition-duration": 300,
+			"reveal-delay": 120
+		}
+	},
+	"group/bluetooth": {
+		"orientation": "inherit",
+		"modules": ["bluetooth", "custom/bt-info"],
+		"drawer": {
+			"transition-duration": 300,
+			"reveal-delay": 120
+		}
+	},
+	"group/clock": {
+		"orientation": "inherit",
+		"modules": ["clock", "custom/seconds"],
+		"drawer": {
+			"transition-duration": 300,
+			"reveal-delay": 120
+		}
+	},
+	"custom/wifi-info": {
+		"exec": "$HOME/.config/waybar/wifi-info.sh",
+		"interval": 5,
+		"tooltip": false
+	},
+	"custom/bt-info": {
+		"exec": "$HOME/.config/waybar/bt-info.sh",
+		"interval": 30,
+		"return-type": "json",
+		"tooltip": false
+	},
+	"custom/seconds": {
+		"exec": "date +:%S",
+		"interval": 1,
+		"tooltip": false
+	},
 	"sway/workspaces": {
 		"format": "{icon}",
 		"on-scroll-up": "swaymsg workspace next",
@@ -35,32 +75,33 @@
 		"max-length": 50
 	},
 	"clock": {
-		"format": "{:%H:%M:%S}",
+		"format": "{:%H:%M}",
 		"interval": 1,
-		"tooltip": false,
-		"format-alt": "{:%Y/%m/%d}",
-		"format-alt-click": "click-right",
+		"tooltip-format": "<tt>{0:%H:%M:%S}</tt>\n<small>{0:%A, %d %B %Y}</small>",
 		"on-click": "swaync-client -t -sw"
 	},
 	"network": {
-		"format-wifi": " {essid}",
-		"format-ethernet": " {ifname}",
-		"format-disconnected": " ",
+		"format-wifi": "\uf1eb",
+		"format-ethernet": "\uf0200",
+		"format-disconnected": "\uf1eb",
 		"interval": 10,
-		"max-length": 50,
-		"tooltip-format-wifi": "{signaldBm}dBm ({signalStrength}%)",
+		"tooltip-format-wifi": "{essid}\n{signaldBm}dBm ({signalStrength}%) · {ipaddr}",
+		"tooltip-format-ethernet": "{ifname} · {ipaddr}/{cidr} · {linkSpeed}",
+		"tooltip-format-disconnected": "Disconnected",
 		"on-click": "kitty -e 'nmtui'"
 	},
 	"bluetooth": {
 		"format-on": "\uf293",
-		"format-connected": "\uf293 {device_alias}",
-		"format-connected-battery": "\uf293 {device_alias} {device_battery_percentage}%",
-		"format-off": "",
-		"format-disabled": "",
+		"format-connected": "\uf293",
+		"format-connected-battery": "\uf293",
+		"format-off": "\uf293",
+		"format-disabled": "\uf293",
 		"format-no-controller": "",
 		"tooltip-format-on": "Bluetooth on (not connected)",
 		"tooltip-format-off": "Bluetooth off",
-		"tooltip-format-connected": "{device_alias} {device_battery_percentage}%",
+		"tooltip-format-connected": "{device_enumerate}",
+		"tooltip-format-enumerate-connected": "{device_alias}",
+		"tooltip-format-enumerate-connected-battery": "{device_alias}  {device_battery_percentage}%",
 		"on-click": "blueman-manager"
 	},
 	"cpu": {
