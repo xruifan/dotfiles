@@ -119,9 +119,14 @@ end ---@diagnostic disable-next-line: undefined-field
 vim.opt.runtimepath:prepend(lazypath)
 
 -- [[ Configure and install plugins ]]
-require('lazy').setup {
+require('lazy').setup({
   { import = 'plugins' },
-}
+}, {
+  -- Cap parallel git tasks: unlimited (the Linux default) bursts 34 parallel
+  -- DNS lookups at the router resolver (192.168.100.53), which drops them
+  -- after ~9 queries -> "Could not resolve host: github.com" on sync/update.
+  concurrency = 4,
+})
 
 -- [[ Big-file handling (see lua/bigfile.lua) ]]
 require('bigfile').setup()
