@@ -18,7 +18,8 @@ Personal dotfiles managed with [GNU Stow](https://www.gnu.org/software/stow/), s
 
 ```sh
 sudo pacman -S stow zsh tmux neovim sway swaybg waybar swaync wofi grim slurp \
-  wl-clipboard swaylock swayidle playerctl fcitx5 htop
+  wl-clipboard swaylock swayidle playerctl fcitx5 htop cliphist gammastep \
+  swappy udiskie kanshi
 yay -S wlogout   # AUR-only
 ```
 
