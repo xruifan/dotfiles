@@ -1,8 +1,5 @@
 {
 	"$schema": "https://opencode.ai/config.json",
-	"plugins": [
-		"oh-my-openagent@latest"
-	],
 	"mcp": {
 		"servers": {
 			"chrome-devtools": {
