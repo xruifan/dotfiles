@@ -20,7 +20,7 @@
 		"memory",
 		"temperature",
 		"battery",
-		"backlight",
+		"custom/backlight",
 		"pulseaudio",
 		"clock",
 		"tray",
@@ -106,12 +106,12 @@
 		"critical-threshold": 80,
 		"tooltip-format": "{temperatureF}°F, {temperatureK}°K"
 	},
-	"backlight": {
-		"format": "{icon} {percent}%",
-		"format-icons": [
-			"󰃟",
-			"󰃠"
-		]
+	"custom/backlight": {
+		"exec": "$HOME/.config/waybar/backlight.sh",
+		"interval": 2,
+		"return-type": "json",
+		"format": "{}",
+		"tooltip": false
 	},
 	"pulseaudio": {
 		"format": "{icon} {volume}%",
