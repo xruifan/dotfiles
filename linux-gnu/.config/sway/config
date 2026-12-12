@@ -189,15 +189,7 @@ mode "resize" {
 }
 bindsym $mod+r mode "resize"
 
-# Screenshots
-bindsym Print exec grim ~/Pictures/$(date +'%Y-%m-%d_%H-%M-%S').png
-bindsym $mod+Print exec grim -g "$(slurp -o)" ~/Pictures/$(date +'%Y-%m-%d_%H-%M-%S').png
-bindsym Shift+Print exec grim -g "$(slurp)" ~/Pictures/$(date +'%Y-%m-%d_%H-%M-%S').png
-
-# Clipboard Screenshots
-bindsym Ctrl+Print exec grim - | wl-copy
-bindsym Ctrl+$mod+Print exec grim -g "$(slurp -o)" - | wl-copy
-bindsym Ctrl+Shift+Print exec grim -g "$(slurp)" - | wl-copy
+# Screenshots: region select, then save or copy from the swappy window
 bindsym $mod+Shift+Print exec grim -g "$(slurp)" - | swappy -f -
 
 # Clipboard history (text and images copied anywhere, newest first)
