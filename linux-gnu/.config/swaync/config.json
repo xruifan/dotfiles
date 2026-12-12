@@ -101,7 +101,7 @@
 					"type": "toggle",
 					"active": false,
 					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then nmcli radio wifi on; else nmcli radio wifi off; fi'",
-					"update-command": "sh -c 'test \"$(nmcli radio wifi)\" = enabled && echo true || echo false'"
+					"update-command": "test $(nmcli radio wifi) = enabled && echo true || echo false"
 				}
 			]
 		},
@@ -116,7 +116,7 @@
 					"type": "toggle",
 					"active": false,
 					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then bluetoothctl power on; else bluetoothctl power off; fi'",
-					"update-command": "sh -c 'bluetoothctl show 2>/dev/null | grep -q \"Powered: yes\" && echo true || echo false'"
+					"update-command": "bluetoothctl show 2>/dev/null | grep -q 'Powered: yes' && echo true || echo false"
 				}
 			]
 		}
