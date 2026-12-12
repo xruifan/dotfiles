@@ -38,7 +38,7 @@ exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 # Clipboard history, USB automount, output profiles
 exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
-exec udiskie
+exec udiskie --notify --smart-tray
 exec kanshi
 
 # Change volume or toggle mute
