@@ -55,14 +55,15 @@
 			"text": "Do not disturb"
 		},
 		"buttons-grid": {
-			"buttons-per-row": 1,
+			"buttons-per-row": 2,
 			"actions": [
 				{
 					"label": "Night 4500K",
-					"type": "toggle",
-					"active": false,
-					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then pkill -9 -x gammastep; gammastep -m drm -O 4500; else pkill -9 -x gammastep; setsid gammastep >/dev/null 2>&1 & fi'",
-					"update-command": "sh -c 'pgrep -x gammastep >/dev/null && echo false || echo true'"
+					"command": "gammastep -m drm -O 4500"
+				},
+				{
+					"label": "Day 6500K",
+					"command": "gammastep -m drm -O 6500"
 				}
 			]
 		}
