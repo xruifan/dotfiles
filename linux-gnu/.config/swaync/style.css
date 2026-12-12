@@ -27,34 +27,50 @@
     box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
 }
 
-/* Custom buttons (e.g. Night color temperature toggle) */
+/* Pull the toggle row up beside its label (like the Do not disturb row) */
+.widget-buttons-grid {
+    margin-top: -46px;
+}
+
+/* Color temperature toggle styled as a switch: pill track with a round
+   knob (radial gradient) that slides left/right on :checked */
 .widget-buttons-grid flowboxchild > button {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid #333333;
-    border-radius: 13px;
-    color: #e6e6e6;
-    padding: 0;
+    margin-left: 310px;
     min-height: 26px;
-    margin-left: 260px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 13px;
+    background-color: rgba(255, 255, 255, 0.14);
+    background-image: radial-gradient(circle, #ffffff 58%, rgba(255, 255, 255, 0) 60%);
+    background-repeat: no-repeat;
+    background-size: 26px 26px;
+    background-position: left center;
+    transition-property: background-color, background-position, border-color;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
+}
+
+.widget-buttons-grid flowboxchild > button:hover {
+    background-color: rgba(255, 255, 255, 0.20);
 }
 
 .widget-buttons-grid flowboxchild > button:focus {
-    border-color: #333333;
+    border-color: rgba(255, 255, 255, 0.25);
     box-shadow: none;
+}
+
+.widget-buttons-grid flowboxchild > button.toggle:checked {
+    background-color: #7aa2f7;
+    background-position: right center;
+    border-color: #7aa2f7;
+}
+
+.widget-buttons-grid flowboxchild > button.toggle:checked:hover {
+    background-color: #8db1f9;
 }
 
 .widget-buttons-grid flowboxchild > button.toggle:checked:focus {
     border-color: #7aa2f7;
-}
-
-.widget-buttons-grid flowboxchild > button:hover {
-    background: rgba(255, 255, 255, 0.12);
-}
-
-.widget-buttons-grid flowboxchild > button.toggle:checked {
-    background: rgba(122, 162, 247, 0.28);
-    border-color: #7aa2f7;
-    color: #ffffff;
 }
 
 /* Title row with the Clear all button */
