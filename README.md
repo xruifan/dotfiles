@@ -19,7 +19,8 @@ Personal dotfiles managed with [GNU Stow](https://www.gnu.org/software/stow/), s
 ```sh
 sudo pacman -S stow zsh tmux neovim sway swaybg waybar swaync wofi grim slurp \
   wl-clipboard swaylock swayidle playerctl fcitx5 htop cliphist gammastep \
-  swappy udiskie kanshi libappindicator-gtk3 bluez bluez-utils blueman
+  swappy udiskie kanshi libappindicator-gtk3 bluez bluez-utils blueman \
+  network-manager-applet nm-connection-editor
 yay -S wlogout pwvucontrol   # AUR-only
 ```
 
