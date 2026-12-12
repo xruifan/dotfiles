@@ -78,6 +78,12 @@ button:hover {
     padding-right: 9px;
 }
 
+/* The ethernet glyph's ink overflows its advance less than the wifi
+ * glyph's (0.32em vs 0.55em), so trim right padding to visually match */
+#network.ethernet {
+    padding-right: 5px;
+}
+
 #bluetooth {
     padding-right: 2px;
 }
