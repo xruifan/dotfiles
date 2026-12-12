@@ -33,6 +33,7 @@
 		"calendar",
 		"title",
 		"dnd",
+		"buttons-grid",
 		"notifications"
 	],
 	"widget-config": {
@@ -52,6 +53,18 @@
 		},
 		"dnd": {
 			"text": "Do not disturb"
+		},
+		"buttons-grid": {
+			"buttons-per-row": 1,
+			"actions": [
+				{
+					"label": "Night 4500K",
+					"type": "toggle",
+					"active": false,
+					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then pkill -9 -x gammastep; gammastep -m drm -O 4500; else pkill -9 -x gammastep; setsid gammastep >/dev/null 2>&1 & fi'",
+					"update-command": "sh -c 'pgrep -x gammastep >/dev/null && echo false || echo true'"
+				}
+			]
 		}
 	}
 }

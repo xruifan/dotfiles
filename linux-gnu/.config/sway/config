@@ -161,6 +161,9 @@ bindsym $mod+Shift+minus move scratchpad
 # Lock the screen
 bindsym $mod+Escape exec --no-startup-id swaylock -f -c 000000
 
+# Toggle gammastep manual night override (4500K) / back to auto schedule
+bindsym $mod+Shift+g exec --no-startup-id bash -c 'if pgrep -x gammastep >/dev/null; then pkill -9 -x gammastep; gammastep -m drm -O 4500; else setsid gammastep >/dev/null 2>&1 & fi'
+
 # Notification center (with calendar)
 bindsym $mod+n exec --no-startup-id swaync-client -t -sw
 

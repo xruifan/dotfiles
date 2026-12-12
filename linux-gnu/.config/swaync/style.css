@@ -27,6 +27,25 @@
     box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
 }
 
+/* Custom buttons (e.g. Night color temperature toggle) */
+.widget-buttons-grid flowboxchild > button {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid #333333;
+    border-radius: 10px;
+    color: #e6e6e6;
+    padding: 6px 10px;
+}
+
+.widget-buttons-grid flowboxchild > button:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.widget-buttons-grid flowboxchild > button.toggle:checked {
+    background: rgba(122, 162, 247, 0.28);
+    border-color: #7aa2f7;
+    color: #ffffff;
+}
+
 /* Title row with the Clear all button */
 .widget-title > label {
     font-size: 1.15rem;
