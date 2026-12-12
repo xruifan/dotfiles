@@ -201,7 +201,7 @@ bindsym Ctrl+Shift+Print exec grim -g "$(slurp)" - | wl-copy
 bindsym $mod+Shift+Print exec grim -g "$(slurp)" - | swappy -f -
 
 # Clipboard history (text and images copied anywhere, newest first)
-bindsym $mod+Shift+v exec --no-startup-id bash -c 'cliphist list | wofi --dmenu | cliphist decode | wl-copy'
+bindsym $mod+Shift+v exec --no-startup-id $HOME/.config/sway/cliphist-menu.sh
 
 # Configure px of space between windows and to the screen edges.
 default_border pixel 4
