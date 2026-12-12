@@ -83,8 +83,8 @@
 	},
 	"network": {
 		"format-wifi": "\uf1eb",
-		"format-ethernet": "\uf0200",
-		"format-disconnected": "\uf1eb",
+		"format-ethernet": "\uef44",
+		"format-disconnected": "\uead0",
 		"interval": 10,
 		"tooltip-format-wifi": "{essid}\n{signaldBm}dBm ({signalStrength}%) · {ipaddr}",
 		"tooltip-format-ethernet": "{ifname} · {ipaddr}/{cidr} · {linkSpeed}",
