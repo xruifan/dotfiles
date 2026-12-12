@@ -59,11 +59,11 @@
 			"actions": [
 				{
 					"label": "Night 4500K",
-					"command": "gammastep -m drm -O 4500"
+					"command": "gammastep -m drm -l manual:25.0478:121.5319 -P -O 4500"
 				},
 				{
 					"label": "Day 6500K",
-					"command": "gammastep -m drm -O 6500"
+					"command": "gammastep -m drm -l manual:25.0478:121.5319 -P -O 6500"
 				}
 			]
 		}
