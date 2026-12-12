@@ -34,6 +34,7 @@
 		"title",
 		"dnd",
 		"buttons-grid",
+		"slider",
 		"notifications"
 	],
 	"widget-config": {
@@ -59,9 +60,22 @@
 			"actions": [
 				{
 					"label": "Color Temp",
-					"command": "python3 ~/.config/swaync/temp-popup.py"
+					"type": "toggle",
+					"active": false,
+					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then mkdir -p ~/.local/state; touch ~/.local/state/gammastep-enabled; v=$(cat ~/.local/state/gammastep-temp 2>/dev/null || echo 4500); pkill -9 -x gammastep; sleep 0.3; setsid gammastep -m wayland -l manual:25.0478:121.5319 -t $v:$v >/dev/null 2>&1 & else rm -f ~/.local/state/gammastep-enabled; pkill -9 -x gammastep; fi'",
+					"update-command": "sh -c 'test -f ~/.local/state/gammastep-enabled && echo true || echo false'"
 				}
 			]
+		},
+		"slider": {
+			"label": "Temp",
+			"min": 1000,
+			"max": 6500,
+			"min_limit": 1000,
+			"max_limit": 6500,
+			"value_scale": 0,
+			"cmd_setter": "$HOME/.config/swaync/gammastep-set.sh $value",
+			"cmd_getter": "sh -c 'cat ~/.local/state/gammastep-temp 2>/dev/null || echo 6500'"
 		}
 	}
 }
