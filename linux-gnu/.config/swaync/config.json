@@ -79,7 +79,7 @@
 			"cmd_getter": "sh -c 'cat ~/.local/state/gammastep-temp 2>/dev/null || echo 6500'"
 		},
 		"label": {
-			"text": "Sunlight"
+			"text": "Night Light"
 		}
 	}
 }
