@@ -57,8 +57,9 @@
 	},
 	"custom/bt-info": {
 		"exec": "$HOME/.config/waybar/bt-info.sh",
-		"interval": 30,
+		"interval": 5,
 		"return-type": "json",
+		"hide-empty-text": true,
 		"tooltip": false
 	},
 	"custom/seconds": {
@@ -94,8 +95,8 @@
 		"format-on": "\uf293",
 		"format-connected": "\uf293",
 		"format-connected-battery": "\uf293",
-		"format-off": "\uf293",
-		"format-disabled": "\uf293",
+		"format-off": "",
+		"format-disabled": "",
 		"format-no-controller": "",
 		"tooltip-format-on": "Bluetooth on (not connected)",
 		"tooltip-format-off": "Bluetooth off",

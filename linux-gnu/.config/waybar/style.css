@@ -74,19 +74,18 @@ button:hover {
     padding: 0 4px;
 }
 
-#network,
-#bluetooth {
-    padding-right: 6px;
+#network {
+    padding-right: 9px;
 }
 
-/* Bluetooth on/off but not connected: keep the icon dimmed */
+#bluetooth {
+    padding-right: 2px;
+}
+
+/* Bluetooth on but not connected: keep the icon dimmed.
+ * Off/disabled formats are empty, so the module disappears entirely. */
 #bluetooth.on {
     opacity: 0.45;
-}
-
-#bluetooth.off,
-#bluetooth.disabled {
-    opacity: 0.3;
 }
 
 #clock {
@@ -104,6 +103,12 @@ button:hover {
     100% {
         color: Crimson;
     }
+}
+
+/* Keep a normal gap before cpu when the bluetooth group is collapsed
+ * (wifi -> cpu is otherwise the tightest spacing on the bar). */
+label#cpu {
+    margin-left: 5px;
 }
 
 #cpu.warning, #memory.warning {
@@ -130,8 +135,9 @@ label:focus {
     background-color: White;
 }
 
+/* Disconnected: dim like the idle bluetooth icon, not red */
 #network.disconnected {
-    color: Red;
+    opacity: 0.45;
 }
 
 #temperature.critical {
@@ -172,7 +178,7 @@ label:focus {
 
 #custom-bt-info {
     padding: 0;
-    margin-left: -6px;
+    margin-left: -2px;
     margin-top: -2px;
     margin-bottom: 2px;
 }
@@ -186,5 +192,20 @@ label:focus {
  * margins; collapse it so it does not leave a gap on the bar. */
 box.empty {
     margin: 0;
+    padding: 0;
+}
+
+/* The bluetooth group box shares the "bluetooth" name with its leader
+ * label, so the ID rules above pad it too; outrank them when empty. */
+#bluetooth.empty {
+    margin: 0;
+    padding: 0;
+}
+
+/* Group boxes share their leader's name, so ID padding rules stack on
+ * both the box and the label. Keep the padding on the label only. */
+box#network,
+box#bluetooth,
+box#clock {
     padding: 0;
 }
