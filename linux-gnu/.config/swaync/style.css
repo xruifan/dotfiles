@@ -31,7 +31,7 @@
 .widget-buttons-grid flowboxchild > button {
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid #333333;
-    border-radius: 10px;
+    border-radius: 20px;
     color: #e6e6e6;
     padding: 6px 10px;
 }
