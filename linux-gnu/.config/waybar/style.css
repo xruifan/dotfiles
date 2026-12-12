@@ -67,6 +67,7 @@ button:hover {
 #temperature,
 #backlight,
 #network,
+#bluetooth,
 #pulseaudio,
 #tray {
     padding: 0 4px;

@@ -15,6 +15,7 @@
 	],
 	"modules-right": [
 		"network",
+		"bluetooth",
 		"cpu",
 		"memory",
 		"temperature",
@@ -49,6 +50,18 @@
 		"max-length": 50,
 		"tooltip-format-wifi": "{signaldBm}dBm ({signalStrength}%)",
 		"on-click": "kitty -e 'nmtui'"
+	},
+	"bluetooth": {
+		"format-on": "\uf293",
+		"format-connected": "\uf293 {device_alias}",
+		"format-connected-battery": "\uf293 {device_alias} {device_battery_percentage}%",
+		"format-off": "",
+		"format-disabled": "",
+		"format-no-controller": "",
+		"tooltip-format-on": "Bluetooth on",
+		"tooltip-format-off": "Bluetooth off",
+		"tooltip-format-connected": "{device_alias} {device_battery_percentage}%",
+		"on-click": "blueman-manager"
 	},
 	"cpu": {
 		"states": {
