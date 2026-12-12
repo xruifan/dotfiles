@@ -7,5 +7,5 @@ printf '%s' "$v" > "$HOME/.local/state/gammastep-temp"
 if [ -f "$HOME/.local/state/gammastep-enabled" ]; then
   pkill -9 -x gammastep 2>/dev/null
   sleep 0.3
-  setsid gammastep -m wayland -l manual:25.0478:121.5319 -r -t "$v:$v" >/dev/null 2>&1 &
+  setsid gammastep -r -t "$v:$v" >/dev/null 2>&1 &
 fi

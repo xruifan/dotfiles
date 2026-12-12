@@ -68,7 +68,7 @@
 					"label": "",
 					"type": "toggle",
 					"active": false,
-					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then mkdir -p ~/.local/state; touch ~/.local/state/gammastep-enabled; v=$(cat ~/.local/state/gammastep-temp 2>/dev/null || echo 4500); pkill -9 -x gammastep; sleep 0.3; setsid gammastep -m wayland -l manual:25.0478:121.5319 -r -t $v:$v >/dev/null 2>&1 & else rm -f ~/.local/state/gammastep-enabled; pkill -9 -x gammastep; fi'",
+					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then mkdir -p ~/.local/state; touch ~/.local/state/gammastep-enabled; v=$(cat ~/.local/state/gammastep-temp 2>/dev/null || echo 4500); pkill -9 -x gammastep; sleep 0.3; setsid gammastep -r -t $v:$v >/dev/null 2>&1 & else rm -f ~/.local/state/gammastep-enabled; pkill -9 -x gammastep; fi'",
 					"update-command": "sh -c 'test -f ~/.local/state/gammastep-enabled && echo true || echo false'"
 				}
 			]
