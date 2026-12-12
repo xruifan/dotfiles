@@ -35,13 +35,14 @@ exec --no-startup-id fcitx5 -d
 # Polkit-gnome-authentication-agent-1
 exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1
 
-# Clipboard history, USB automount, output profiles
+# Clipboard history, USB automount, output profiles, night color temperature
+# (gammastep uses the drm method: wlroots gamma-control reports no support
+# on this hardware, but setting DRM gamma ramps directly works)
 exec wl-paste --type text --watch cliphist store
 exec wl-paste --type image --watch cliphist store
 exec udiskie
 exec kanshi
-# gammastep is not autostarted: this desktop's outputs report no gamma
-# adjustment support (config kept in ~/.config/gammastep for manual use)
+exec gammastep
 
 # Change volume or toggle mute
 bindsym XF86AudioRaiseVolume exec --no-startup-id wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 2%+
