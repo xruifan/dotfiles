@@ -155,10 +155,17 @@ label:focus {
 
 #custom-power {
     padding: 0 4px;
+    transition-property: color;
     transition-duration: .2s;
 }
 
 #custom-power:hover {
+    color: Crimson;
+}
+
+/* Custom modules get prelight on their parent box/eventbox, not the label */
+box:hover > label#custom-power,
+eventbox:hover label#custom-power {
     color: Crimson;
 }
 
