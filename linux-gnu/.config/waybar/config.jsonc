@@ -52,7 +52,7 @@
 		"on-click": "kitty -e 'nmtui'"
 	},
 	"bluetooth": {
-		"format-on": "\uf293 Not connected",
+		"format-on": "\uf293",
 		"format-connected": "\uf293 {device_alias}",
 		"format-connected-battery": "\uf293 {device_alias} {device_battery_percentage}%",
 		"format-off": "",
