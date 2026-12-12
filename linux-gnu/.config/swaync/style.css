@@ -40,6 +40,12 @@
     background: rgba(255, 255, 255, 0.12);
 }
 
+.widget-buttons-grid flowboxchild > button.toggle:checked {
+    background: rgba(122, 162, 247, 0.28);
+    border-color: #7aa2f7;
+    color: #ffffff;
+}
+
 /* Title row with the Clear all button */
 .widget-title > label {
     font-size: 1.15rem;
