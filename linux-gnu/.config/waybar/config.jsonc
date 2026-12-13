@@ -33,8 +33,8 @@
 			"custom/wifi-info"
 		],
 		"drawer": {
-			"transition-duration": 300,
-			"reveal-delay": 120
+			"transition-duration": 180,
+			"reveal-delay": 60
 		}
 	},
 	"group/bluetooth": {
@@ -44,8 +44,8 @@
 			"custom/bt-info"
 		],
 		"drawer": {
-			"transition-duration": 300,
-			"reveal-delay": 120
+			"transition-duration": 180,
+			"reveal-delay": 60
 		}
 	},
 	"group/clock": {
@@ -55,26 +55,29 @@
 			"custom/seconds"
 		],
 		"drawer": {
-			"transition-duration": 300,
-			"reveal-delay": 120
+			"transition-duration": 180,
+			"reveal-delay": 60
 		}
 	},
 	"custom/wifi-info": {
 		"exec": "$HOME/.config/waybar/wifi-info.sh",
 		"interval": 5,
-		"tooltip": false
+		"tooltip": false,
+		"on-click": "kitty -e 'nmtui'"
 	},
 	"custom/bt-info": {
 		"exec": "$HOME/.config/waybar/bt-info.sh",
 		"interval": 5,
 		"return-type": "json",
 		"hide-empty-text": true,
-		"tooltip": false
+		"tooltip": false,
+		"on-click": "blueman-manager"
 	},
 	"custom/seconds": {
 		"exec": "date +:%S",
 		"interval": 1,
-		"tooltip": false
+		"tooltip": false,
+		"on-click": "swaync-client -t -sw"
 	},
 	"sway/workspaces": {
 		"format": "{icon}",
