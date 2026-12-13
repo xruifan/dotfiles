@@ -132,7 +132,7 @@
 			"warning": 50,
 			"critical": 80
 		},
-		"format": "󰗮 {percentage}%",
+		"format": " {percentage}%",
 		"interval": 10,
 		"on-click": "kitty -e htop -s PERCENT_MEM",
 		"on-click-middle": "kitty -e htop -s PERCENT_MEM",
