@@ -41,6 +41,7 @@ exec wl-paste --type image --watch cliphist store
 exec udiskie --notify --smart-tray
 exec kanshi
 exec --no-startup-id $HOME/.config/swaync/gammastep-restore.sh
+exec --no-startup-id $HOME/.config/swaync/bluetooth-restore.sh
 
 # Change volume or toggle mute
 bindsym XF86AudioRaiseVolume exec --no-startup-id wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 2%+

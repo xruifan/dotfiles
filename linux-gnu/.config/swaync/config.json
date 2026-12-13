@@ -115,7 +115,7 @@
 					"label": "",
 					"type": "toggle",
 					"active": false,
-					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then bluetoothctl power on; else bluetoothctl power off; fi'",
+					"command": "sh -c 'if [ \"$SWAYNC_TOGGLE_STATE\" = true ]; then mkdir -p ~/.local/state; touch ~/.local/state/bluetooth-enabled; rfkill unblock bluetooth 2>/dev/null; bluetoothctl power on; else rm -f ~/.local/state/bluetooth-enabled; bluetoothctl power off; fi'",
 					"update-command": "bluetoothctl show 2>/dev/null | grep -q 'Powered: yes' && echo true || echo false"
 				}
 			]
